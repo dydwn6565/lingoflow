@@ -1,0 +1,6 @@
+{
+  "name": "LingoFlow",
+  "description": "An interactive, AI-powered language learning platform featuring spaced-repetition flashcards, adaptive quizzes, writing feedback, and an administrative word manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
